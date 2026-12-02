@@ -17,8 +17,8 @@ La unidad de análisis es el **municipio-elección** (elecciones de ayuntamiento
 2. Instalar los paquetes (una sola vez):
    ```r
    install.packages(c("dplyr", "tidyr", "readr", "purrr", "ggplot2", "scales",
-                      "sf", "spdep", "sandwich", "lmtest", "marginaleffects",
-                      "flextable", "officer"))
+                   "sf", "spdep", "spatialreg", "sandwich", "lmtest",
+                   "marginaleffects", "flextable", "officer"))
    ```
 3. Correr los tres scripts en orden:
    ```r
@@ -35,7 +35,7 @@ La primera vez, el script 1 descarga el mapa municipal del INEGI (requiere inter
 |---|---|---|
 | `1_limpieza_y_variables.R` | Calcula el NEC con los resultados del INE, asigna los eventos de UCDP a cada municipio por coordenadas, calcula la violencia en municipios vecinos, cuenta los eventos de Votar entre Balas, cruza las claves del INE con las del INEGI y arma la base final | `data/procesados/base_analisis.csv` |
 | `2_descriptivos.R` | Tablas y figuras descriptivas | `tablas/tabla_descriptivos.csv`, `figuras/fig1` a `fig3` |
-| `3_modelos.R` | Modelos de regresión (MCO con efectos fijos de estado y año, errores agrupados por municipio), pruebas de robustez y valores predichos | `tablas/tablas_modelos.docx`, `figuras/fig4_nec_predicho.png` |
+| `3_modelos.R` | Modelos de regresión (MCO con efectos fijos de estado y año, errores agrupados por municipio), pruebas de dependencia espacial (I de Moran y multiplicadores de Lagrange), modelos de rezago y de error espacial, pruebas de robustez (incluido un modelo de Poisson) y valores predichos | `tablas/tablas_modelos.docx`, `figuras/fig4_nec_predicho.png`, `figuras/fig5_coeficientes.png` |
 
 ## Organización de los archivos
 
