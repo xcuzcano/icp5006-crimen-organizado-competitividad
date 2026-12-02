@@ -1,0 +1,9 @@
+prueba,valor,p
+I de Moran del NEC,0.342,0
+I de Moran de los residuos (M4),0.139,9.798999999999998e-62
+LM error,250.4,0
+LM rezago,242.1,0
+LM error robusto,12.26,4.64e-4
+LM rezago robusto,3.948,0.04692
+I de Moran de los residuos (rezago espacial),9.633e-4,0.448
+I de Moran de los residuos (error espacial),-0.007812,0.8067

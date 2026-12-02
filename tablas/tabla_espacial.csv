@@ -1,0 +1,17 @@
+Variable,(1),(2),(3)
+Violencia del crimen organizado,"-0,149***","-0,150***","-0,141***"
+,"(0,032)","(0,039)","(0,039)"
+Violencia político-criminal,"-0,119+","-0,088","-0,061"
+,"(0,071)","(0,072)","(0,071)"
+Violencia en municipios vecinos,"0,119***","0,109***","0,112**"
+,"(0,034)","(0,033)","(0,036)"
+Tamaño (log lista nominal),"0,153***","0,134***","0,134***"
+,"(0,015)","(0,012)","(0,013)"
+Constante,"1,420***","0,768**","1,516***"
+,"(0,273)","(0,255)","(0,296)"
+ρ (rezago espacial del NEC),,"0,262***",
+λ (error espacial),,,"0,285***"
+I de Moran de los residuos,"0,139***","0,001","-0,008"
+Efectos fijos de estado y año,Sí,Sí,Sí
+Observaciones,5.321,5.321,5.321
+AIC,15.408,15.201,15.191
